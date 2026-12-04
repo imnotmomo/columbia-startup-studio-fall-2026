@@ -1,6 +1,6 @@
 # Restroom Ready demand strategy
 
-**Team:** Five Girls · **Updated:** November 30, 2026  
+**Team:** Five Girls · **Updated:** December 2, 2026
 **Website:** https://nyc.imfinethanku.me/find/  
 **App Store:** https://apps.apple.com/us/app/restroom-ready/id6826010051  
 **TestFlight:** https://testflight.apple.com/join/PxWSpdJ8
@@ -28,7 +28,9 @@ Our earlier forecast was 10,000 sessions × 1% conversion = 100 waitlist signups
 
 ## What changes next and why
 
-We are shifting from buying broad reach to measuring relevant local acquisition. The next paid test needs a documented question, one audience, one angle and a numerical bar committed before launch. We will first check one real ad-to-account-to-card-open path and save the actual tracking evidence. We will not add more paid budget as part of this plan.
+Our current acquisition plan is to continue unpaid Instagram, Nextdoor and NYC-related posts in the Threads app. The message is a practical restroom lookup before walking over. New paid advertising is paused while we review the Reddit result and verify attribution.
+
+The plan below was set on December 2 for additional placements. Its proposed targets do not apply retroactively to posts already published. We will first check the relevant link-to-landing-page and account-to-card-open measurements, then record each placement and its actual result.
 
 Website guest browsing lets people try a lookup before signing in. Saving and contributing require an account. We will test whether explaining those benefits makes people more willing to register. The currently distributed iPhone version retains its account requirement, so the web and iPhone entry flows need separate analysis.
 
@@ -38,8 +40,8 @@ These working allocations preserve the HW6 rotation. Planned outreach is not a c
 
 | Week | Lead / second owner | Planned work |
 | --- | --- | --- |
-| November 27–December 3 | Zheli Chen / Zhenni Yue | Finish the Reddit readout, one X post, one approved local-group update and relevant replies. |
-| December 4–10 | Ziying Zhou / Ciarrah Wang | Share an actual product improvement and use the best measured local source. |
+| November 27–December 3 | Zheli Chen / Zhenni Yue | Finish the Reddit readout and prepare the December 2 organic plan: Instagram, Nextdoor and NYC topics on Threads. |
+| December 4–10 | Ziying Zhou / Ciarrah Wang | Continue the organic posts, record replies and source-level outcomes, and refine the best-performing messages. |
 | December 11–17 | Siqi Jiang / Ziying Zhou | NYC travel use cases and one relevant placement request before the team presentation. |
 | December 18 | Zhenni Yue / Zheli Chen | Demo Day sharing through existing channels using the actual release status. |
 
@@ -47,10 +49,46 @@ Each week the lead prepares the message and requests permission where needed. Th
 
 | Channel | Audience, message and schedule | Measurement |
 | --- | --- | --- |
-| Local Facebook / neighborhood groups | People planning NYC outings. Ask permission, then aim for one useful post per week: “Out in NYC and unsure where you can use a restroom? Check reported hours, entry rules and amenities before walking over. Try one lookup and tell us what information is missing.” | Record exact group, rules, date, owner, permalink, tagged visits, signups and feedback. |
-| X | NYC residents and visitors. Aim for two original posts and five relevant replies in a normal week, reduced to one post during Thanksgiving week. Explain one practical lookup rather than repeat promotion. | Use a separate tagged link per placement. Review replies and account-to-card-open completions after seven days. |
-| Medium | Practical NYC guides. One useful guide or update in a normal week, with a distribution request to a relevant publication. Check venue details and promotional rules first. | Keep drafts separate from published posts. Log referral visits and signups from the actual article link. |
-| Paid ads | Finish the existing readout before another launch. Use supported devices and confirm whether NYC communities deliver relevant local traffic. | Retain campaign settings, report dates/timezone, impressions, clicks, spend, installs, signups and attribution window. Unknown results stay unknown. |
+| Instagram | NYC residents and visitors. Show a short, real lookup around Times Square or SoHo, then invite people to try the map. Use the profile or Story link for the relevant destination. | Record post/Story evidence, reach, available link taps, tagged website visits, card opens and genuine signups. |
+| Nextdoor | Share a useful local introduction through the team's actual neighborhood account, using a posting format permitted by the platform. Ask what restroom details neighbors need. | Record the actual neighborhood, permalink, replies and available referral results. |
+| Threads app — NYC topics | Join relevant NYC outing, travel and neighborhood conversations with a practical example. Keep replies useful and avoid repeating the same promotional message. | Save each permalink and its tagged link. Record available views, replies, visits and core actions. |
+| Paid ads / new Medium posts | Pause new paid spend and defer a new Medium placement while we focus on these organic channels. | Preserve earlier results and links. Reconsider after the organic readout. |
+
+## December organic plan and readout
+
+The weekly lead owns publication and the second owner records links and outcomes. The December 2 working allocation is Zheli for product facts and link checks, with Zhenni preparing social copy and keeping the placement log. Ziying and Ciarrah take over the weekly follow-up from December 4 under the rotation above. These are proposed work allocations, not records of completed posts.
+
+| Channel | Proposed additional touches through December 6 | Message | Proposed success bar and next decision |
+| --- | --- | --- | --- |
+| **Instagram** | Two posts or short videos and two Stories, reusing existing product visuals. | “Out in NYC? Check reported restroom hours, entry rules and amenities before walking over. Try Restroom Ready.” | After seven days, at least 10 tagged website visits and three users opening a restroom card, where verified measurement supports that readout. Keep the best format if it clears the bar. If reach produces few taps, change the opening and call to action. |
+| **Nextdoor** | One neighborhood post and up to two helpful replies to relevant comments or discussions. | “We built Restroom Ready to help people find restroom information around NYC. Try a lookup and tell us which local details are missing.” | At least five tagged website visits and one concrete local question, correction or suggestion. Keep if it produces useful local engagement. Revise the message if it gets visits without useful feedback, and pause promotional repetition if it is unwelcome. |
+| **Threads app** | Three NYC-related posts and up to three relevant replies. | Show one lookup use case, such as a day in Times Square or SoHo, and ask which entry details people check before going. | At least five tagged website visits and either two card-opening users or one substantive reply. Keep the most useful topic, change the example when it produces little response, and pause a format that continues to produce no relevant engagement. |
+
+These are forward-looking planning thresholds. Existing posts retain any targets recorded when they were launched. On Friday, December 4, enter results available so far and mark incomplete observation windows as interim. Review each placement again after seven days.
+
+**Budget:** $0 in additional paid media. Continue unpaid posting and reuse existing digital assets.
+
+### Tagged website link examples
+
+| Placement | Website destination |
+| --- | --- |
+| Instagram Story | https://nyc.imfinethanku.me/find/?utm_source=instagram&utm_medium=organic_social&utm_campaign=fivegirls_nyc_dec2026&utm_content=story_01 |
+| Nextdoor post | https://nyc.imfinethanku.me/find/?utm_source=nextdoor&utm_medium=organic_social&utm_campaign=fivegirls_nyc_dec2026&utm_content=neighborhood_01 |
+| Threads post | https://nyc.imfinethanku.me/find/?utm_source=threads&utm_medium=organic_social&utm_campaign=fivegirls_nyc_dec2026&utm_content=nyc_lookup_01 |
+
+### Actual execution record
+
+| Channel | Actual posts or placements | Links / placement evidence | Views, taps, visits, signups, card opens and replies | Current decision |
+| --- | --- | --- | --- | --- |
+| Instagram | One school-community, 24-hour Story on December 1, reported by the team. Individual publishing account/person not yet confirmed. | Story image/archive, exact message and destination link not yet supplied. | **473 views**, as reported. Link taps, tagged visits, replies and platform-specific signup/card-open counts are unavailable. | Continue unpaid Stories and log source-level results. Views alone do not establish whether a signup target was met. |
+| Nextdoor | November 30 placement reported by the team. One link supplied; individual publishing account/person and additional placement count not yet confirmed. | [User-provided post link](https://nextdoor.com/p/bXgYg3y6FKDz?utm_source=share&extras=ODUxNjUxMDk%3D&share_platform=10&utm_campaign=1796268456495&share_action_id=71c48893-ed46-4b44-a8f9-6fb57f7d91f9). Not independently read for this record. Exact message and neighborhood still need to be recorded. | **50 views**, as reported. Link taps, replies and platform-specific signup/card-open counts are unavailable. | Continue relevant unpaid neighborhood outreach and record replies and attributable actions. |
+| Threads app | Actual additional count not yet supplied. | No current-week permalink or screenshot recorded in this file. | No current-week channel data supplied. | Keep NYC-related posts and useful replies as the plan. No completed placement is claimed. |
+
+The team estimates **about 20 users** from the reported organic outreach, defining a user as someone who registered and opened at least one restroom card. Keep this as a team estimate because no supporting source-level GA export has been supplied. The count is not split between Instagram and Nextdoor and remains separate from the historical Reddit result. The view figures do not establish a click-to-signup or view-to-signup rate.
+
+Source: [team execution report received December 2](hw9-ad-result-and-cold-start/execution-evidence/team-report-2026-12-02.md). Publication dates precede the December 2 planning bars, which must not be applied retroactively. Publishing identities and original messages still need to be added; the proposed weekly owners above are not proof of who published these placements.
+
+Enter **0** only when a recorded measurement actually shows zero. Use **not available** when a platform does not expose a metric or the result has not been supplied. A planned post, a draft and a published post are separate records.
 
 ## Posting record and email plan
 
@@ -66,4 +104,4 @@ Account creation does not subscribe someone to marketing email. Contact only tes
 - Before a paid launch, test the actual destination and account flow, check receipt in GA and save the dated evidence. An App Store install needs its own verified attribution path. Overall GA traffic and the [count API](https://nyc.imfinethanku.me/api/user-count) do not provide that attribution.
 - Every Friday, review placements, tagged visits, signups, ordered signup-to-card-open completions, replies and spend. Record what changed and why in the weekly update. Keep QA activity separate.
 
-See the [November 27 update, supplemented November 30](weekly_update_2026-11-27.md) for the current demand-plan change.
+See the [December 4 weekly update, evidence through December 2](weekly_update_2026-12-04.md) for the current organic readout and the [November 27 update, supplemented November 30](weekly_update_2026-11-27.md) for the earlier paid-campaign readout.
